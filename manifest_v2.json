@@ -1,0 +1,49 @@
+{
+  "downloads" : {
+    "xmb10" : {
+      "file_name" : "downloads/band10.bin",
+      "version" : "1.0.3",
+      "versionCode" : 65539
+    },
+    "xmb10nfc" : {
+      "file_name" : "downloads/band10.bin",
+      "version" : "1.0.3",
+      "versionCode" : 65539
+    },
+    "xmb11" : {
+      "file_name" : "downloads/band11.bin",
+      "version" : "1.0.3",
+      "versionCode" : 65539
+    },
+    "xmb11nfc" : {
+      "file_name" : "downloads/band11.bin",
+      "version" : "1.0.3",
+      "versionCode" : 65539
+    }
+  },
+  "ext" : {
+    "enableAstroBoxCreatorFeatures" : true
+  },
+  "item" : {
+    "author" : [
+      {
+        "bindABAccount" : true,
+        "name" : "914173667"
+      }
+    ],
+    "cover" : "media/cover.jpg",
+    "description" : "一枚小蝴蝶结系在顶端，两道同色织绳斜绕磨砂表面，边缘泛起柔和的压痕。圆角数字与绳线呼应，月日下方留有一道短线。\n\n在表盘编辑界面可切换雾粉、冰蓝、浅紫和奶杏四款。上排为小时，下排为分钟，底部显示月日。息屏采用黑底，按所选配色显示双行时间与月日。",
+    "icon" : "media/icon.png",
+    "id" : "979800078901",
+    "name" : "绯色印记",
+    "preview" : [
+      "media/1.jpg",
+      "media/2.jpg",
+      "media/3.jpg"
+    ],
+    "restype" : "watchface"
+  },
+  "links" : [
+
+  ]
+}
